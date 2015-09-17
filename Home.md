@@ -1,5 +1,5 @@
+***
 ### Welcome to the NeuroFizzMath wiki!
-
 ***
 
    This desktop application is written in Python and uses Qt with the help of PyQt. The idea is to create a generalized differential equation solver for many different systems of both linear and nonlinear ODEs and eventually PDEs as well.

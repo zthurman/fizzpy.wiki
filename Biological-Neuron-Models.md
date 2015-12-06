@@ -1,4 +1,4 @@
-Biological Neuron Models
+***Biological Neuron Models
 
 The neuron models explored in this library are:
 * Van der Pol oscillator - The nonlinear oscillator on which Fitzhugh based his model, not really a neuron model but exhibits limit cycle behavior.

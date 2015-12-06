@@ -14,5 +14,7 @@ The neuron models explored in this library are:
 [ML tplot](https://www.dropbox.com/s/cxdxqonrks47j6l/Morris-Lecar_tplot.png?dl=0)
 
 * **Izhikevich** -
+
 * **Hindmarsh-Rose** -
+
 * **Hodgkin-Huxley** -
